@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+*.pyc
+*.pyo
+*.pyd
+
+# Binary model artifacts and local exports
+*.joblib
+*.npz
+*.parquet
+
+# Raw and generated datasets
+*.csv

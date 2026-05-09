@@ -1,0 +1,50 @@
+{
+  "dataset_name": "modelA",
+  "rows": 527947,
+  "id_columns": [
+    "booking_id"
+  ],
+  "target_column": "is_emd_purchased",
+  "categorical_columns": [
+    "OND",
+    "MARKET",
+    "LANGUAGE",
+    "FLIGHT_TYPE",
+    "BROWSER_TYPE",
+    "FIRST_TOUCH_CHANNEL",
+    "LAST_TOUCH_CHANNEL",
+    "LOGIN_STATUS",
+    "LOYALTY_FLAG",
+    "PASSENGER_SEGMENT",
+    "DTD_BAND",
+    "FARE_BAND",
+    "first_rbd",
+    "first_booking_class",
+    "trip_start_month",
+    "trip_start_dayofweek",
+    "sales_month",
+    "sales_dayofweek"
+  ],
+  "numeric_columns": [
+    "ADULTS",
+    "TEENAGERS",
+    "CHILDREN",
+    "INFANTS",
+    "PASSENGER_TOTAL",
+    "DTD",
+    "HOUR_OF_THE_DAY_PL_TIME",
+    "FARE_YQ_TICKET",
+    "segment_count",
+    "is_mixed_rbd",
+    "is_mixed_booking_class"
+  ],
+  "raw_table_path": "data_ModelA\\modelA_table.parquet",
+  "ids_path": "data_ModelA\\modelA_ids.parquet",
+  "target_path": "data_ModelA\\modelA_y.parquet",
+  "preprocessor_path": "data_ModelA\\modelA_preprocessor.joblib",
+  "feature_names_path": "data_ModelA\\modelA_feature_names.txt",
+  "matrix_path": "data_ModelA\\modelA_X_logreg_ready.npz",
+  "encoded_feature_count": 1314,
+  "min_frequency_for_infrequent_categories": 50,
+  "generated_at_utc": "2026-05-09T16:42:34.664906+00:00"
+}
